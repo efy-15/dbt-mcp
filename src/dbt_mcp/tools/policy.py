@@ -95,12 +95,12 @@ tool_policies = {
         name=ToolName.GET_EXPOSURE_DETAILS.value, behavior=ToolBehavior.METADATA
     ),
     # SQL tools
-    ToolName.TEXT_TO_SQL.value: ToolPolicy(
-        name=ToolName.TEXT_TO_SQL.value, behavior=ToolBehavior.METADATA
-    ),
-    ToolName.EXECUTE_SQL.value: ToolPolicy(
-        name=ToolName.EXECUTE_SQL.value, behavior=ToolBehavior.RESULT_SET
-    ),
+    # ToolName.TEXT_TO_SQL.value: ToolPolicy(
+    #     name=ToolName.TEXT_TO_SQL.value, behavior=ToolBehavior.METADATA
+    # ),
+    # ToolName.EXECUTE_SQL.value: ToolPolicy(
+    #     name=ToolName.EXECUTE_SQL.value, behavior=ToolBehavior.RESULT_SET
+    # ),
     # Admin API tools
     ToolName.LIST_JOBS.value: ToolPolicy(
         name=ToolName.LIST_JOBS.value, behavior=ToolBehavior.METADATA
